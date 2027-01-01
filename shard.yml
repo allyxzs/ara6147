@@ -1,0 +1,10 @@
+name: ara6147
+version: 0.1.0
+authors:
+  - allyxzs
+description: "ARA 6147 · Chronicler · Stargazing & Night Sky — Crystal core, local-first, trilingual (EN/PT/ES) leisure agent"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6147:
+    main: src/main.cr
